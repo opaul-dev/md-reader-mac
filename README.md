@@ -74,6 +74,10 @@ Bug reports and pull requests are welcome. For a rendering bug, please include a
 
 The project builds with the Command Line Tools alone, so avoid SwiftUI's `@State`: its macro ships only with the full Xcode. View state lives in `ReaderModel` instead.
 
+## Support this project
+
+MD Reader is free. If it saves you time, you can [sponsor my open-source work](https://github.com/sponsors/opaul-dev). Starring it, reporting bugs and sharing it help too.
+
 ## License
 
 [MIT](LICENSE). The bundled libraries keep their own licenses, listed in [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md).
