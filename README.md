@@ -2,6 +2,10 @@
 
 A small, offline Markdown reader for macOS with a contents sidebar. It only reads: your files are never changed.
 
+**[Download MD Reader for Mac](../../releases/latest)** (Apple chip, macOS 14 or later). On that page, scroll down to **Assets** and click the file ending in `.dmg`. The green **Code** button and the "Source code" files give you the code, not the app.
+
+The first time you open it, macOS will say **"MD Reader" Not Opened**. [Here's what to do](#first-time-opening).
+
 ![MD Reader showing a document next to its contents sidebar](screenshot.png)
 
 ## Features
@@ -23,13 +27,24 @@ Not supported: editing, exporting, Mermaid diagrams and math.
 
 ## Install
 
-You need a Mac with an Apple chip and macOS 14 or later. Development and testing happened on macOS 27; older versions are untested.
+You need a Mac with an Apple chip and macOS 14 or later. To check, choose **Apple menu > About This Mac**: the chip name should start with Apple, not Intel. Development and testing happened on macOS 27; older versions are untested.
 
-1. Download the `.dmg` file from the [latest release](../../releases/latest).
+1. On the [latest release](../../releases/latest) page, scroll down to **Assets** and click the file ending in `.dmg`.
 2. Open it and drag **MD Reader** onto **Applications**.
-3. Open MD Reader. The first time, macOS warns that it can't check the app, because it isn't notarized by Apple. If you trust it, click **Done** (not **Move to Trash** or **Move to Bin**). Then go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway** within about an hour. Confirm, and enter your Mac password if asked. You only do this once.
+3. Open **MD Reader** from your **Applications** folder. macOS will block it the first time. Follow [First time opening](#first-time-opening) below.
 
-If you'd rather not skip that warning, build the app yourself.
+### First time opening
+
+macOS shows **"MD Reader" Not Opened** because the app isn't notarized, which means Apple hasn't checked it. If you trust the app:
+
+1. Click **Done**, not **Move to Trash** or **Move to Bin**.
+2. Open **Apple menu > System Settings > Privacy & Security** and scroll down to **Security**.
+3. Find the message **"MD Reader" was blocked to protect your Mac** and click **Open Anyway**. The button is there for about an hour after you try to open the app. If it's gone, open the app again.
+4. macOS asks once more. Click **Open Anyway** (or **Open**), then enter the password you use to log in to your Mac if asked.
+
+After that, it opens normally. A newer version may need the same steps. On a work or school Mac, ask your IT team first. Apple explains the risks in [Safely open apps on your Mac](https://support.apple.com/en-us/102445).
+
+If you'd rather not skip that warning, [build the app yourself](#build-it-yourself).
 
 ### Build it yourself
 
